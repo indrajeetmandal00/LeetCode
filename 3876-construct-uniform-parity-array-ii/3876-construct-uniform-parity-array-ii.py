@@ -1,3 +1,10 @@
 class Solution:
     def uniformArray(self, A: list[int]) -> bool:
-        return not (min(A) ^ reduce(or_, A)) & 1
+        m=min(A)
+        if m%2==1:
+            return True
+        for x in A:
+            if x%2==1:
+                return False
+        return True
+        
