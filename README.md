@@ -918,6 +918,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/indrajeetmandal00/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/indrajeetmandal00/LeetCode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/indrajeetmandal00/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1401-circle-and-rectangle-overlapping](https://github.com/indrajeetmandal00/LeetCode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/indrajeetmandal00/LeetCode/tree/master/1406-stone-game-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/indrajeetmandal00/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/indrajeetmandal00/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1330,6 +1331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0836-rectangle-overlap](https://github.com/indrajeetmandal00/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0858-mirror-reflection](https://github.com/indrajeetmandal00/LeetCode/tree/master/0858-mirror-reflection) |
+| [1401-circle-and-rectangle-overlapping](https://github.com/indrajeetmandal00/LeetCode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/indrajeetmandal00/LeetCode/tree/master/3025-find-the-number-of-ways-to-place-people-i) |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/indrajeetmandal00/LeetCode/tree/master/3464-maximize-the-distance-between-points-on-a-square) |
 ## Combinatorics
